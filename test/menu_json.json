@@ -1,0 +1,46 @@
+{
+    "menu": [
+        {
+            "restaurant_id": "1",
+            "category": "Extra Large Pizza",
+            "name": "Extra Large Meat Lovers",
+            "description": "Whole pie.",
+            "price": "15.99 USD"
+        },
+	{
+	    "restaurant_id":"1",
+	    "category":"Water",
+	    "name":"Bodyarmor Orange Mango",
+	    "description":"28oz bottle.",
+	    "price" : "2.99 USD"
+	},
+	{
+	    "restaurant_id":"2",
+	    "category":"Smoothies",
+	    "name" :"Ashunti`Way Smoothie",
+	    "description":"Fruit n greens, mango bananas, tropical fruit blend, dragon fruit mix,…",
+	    "price":"5.49 USD"
+	},
+	{
+	    "restaurant_id":"2",
+	    "category":"Smoothies",
+	    "name" :"Groovy Louie Smoothie",
+	    "description":"Mango, taro, coconut milk, pineapple juice or lime. Our fruity tasty smoothies are blended to perfection.",
+	    "price":"5.49 USD"
+	},
+	{
+	    "restaurant_id":"3",
+	    "category":"Philly Fresh Cheesesteaks",
+	    "name" :"Roasted Pepper Cheesesteak",
+	    "description":"Steak sandwich with grilled onions, bell peppers, mushrooms, and your choice of cheese.",
+	    "price":"13.18 USD"
+	},
+	{
+	    "restaurant_id":"3",
+	    "category":"Philly Fresh Cheesesteaks",
+	    "name" :"Loaded Cheesesteak",
+	    "description":"Steak sandwich with grilled onions, bell peppers, mushrooms, and your choice of cheese.",
+	    "price":"14.38 USD"
+	}
+	]
+}

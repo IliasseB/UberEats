@@ -1,0 +1,204 @@
+{
+  "clients": [
+    {
+      "id_client": "client_01",
+      "Nom": "Garcia",
+      "Prénom": "Lucas",
+      "numero_telephone": "06 11 22 33 44",
+      "email": "lucas.garcia@email.com",
+      "Adresse": "123 Main St, Birmingham, AL 35203"
+    },
+    {
+      "id_client": "client_02",
+      "Nom": "Dubois",
+      "Prénom": "Marie",
+      "numero_telephone": "06 55 66 77 88",
+      "email": "marie.dubois@email.com",
+      "Adresse": "456 Oak Ave, Birmingham, AL 35205"
+    },
+    {
+      "id_client": "client_03",
+      "Nom": "Lefevre",
+      "Prénom": "Paul",
+      "numero_telephone": "06 99 88 77 66",
+      "email": "paul.lefevre@email.com",
+      "Adresse": "789 Pine Ln, Birmingham, AL 35207"
+    },
+    {
+      "id_client": "client_04",
+      "Nom": "Moreau",
+      "Prénom": "Camille",
+      "numero_telephone": "06 12 34 56 78",
+      "email": "camille.moreau@email.com",
+      "Adresse": "101 Maple Rd, Hoover, AL 35226"
+    },
+    {
+      "id_client": "client_05",
+      "Nom": "Petit",
+      "Prénom": "Julie",
+      "numero_telephone": "06 23 45 67 89",
+      "email": "julie.petit@email.com",
+      "Adresse": "202 Birch Ct, Birmingham, AL 35217"
+    },
+    {
+      "id_client": "client_06",
+      "Nom": "Simon",
+      "Prénom": "Thomas",
+      "numero_telephone": "06 34 56 78 90",
+      "email": "thomas.simon@email.com",
+      "Adresse": "303 Cedar Dr, Birmingham, AL 35209"
+    },
+    {
+      "id_client": "client_07",
+      "Nom": "Bernard",
+      "Prénom": "Sophie",
+      "numero_telephone": "06 45 67 89 01",
+      "email": "sophie.bernard@email.com",
+      "Adresse": "404 Elm St, Gardendale, AL 35071"
+    },
+    {
+      "id_client": "client_08",
+      "Nom": "Martin",
+      "Prénom": "Alexandre",
+      "numero_telephone": "06 56 78 90 12",
+      "email": "alexandre.martin@email.com",
+      "Adresse": "505 Fir Ave, Vestavia Hills, AL 35216"
+    },
+    {
+      "id_client": "client_09",
+      "Nom": "Durand",
+      "Prénom": "Manon",
+      "numero_telephone": "06 67 89 01 23",
+      "email": "manon.durand@email.com",
+      "Adresse": "606 Spruce Rd, Birmingham, AL 35211"
+    },
+    {
+      "id_client": "client_10",
+      "Nom": "Leroy",
+      "Prénom": "Hugo",
+      "numero_telephone": "06 78 90 12 34",
+      "email": "hugo.leroy@email.com",
+      "Adresse": "707 Ash Ln, Birmingham, AL 35214"
+    },
+    {
+      "id_client": "client_11",
+      "Nom": "Roux",
+      "Prénom": "Emma",
+      "numero_telephone": "06 89 01 23 45",
+      "email": "emma.roux@email.com",
+      "Adresse": "808 Poplar Ct, Birmingham, AL 35222"
+    },
+    {
+      "id_client": "client_12",
+      "Nom": "Girard",
+      "Prénom": "Antoine",
+      "numero_telephone": "06 90 12 34 56",
+      "email": "antoine.girard@email.com",
+      "Adresse": "909 Sycamore Dr, Gardendale, AL 35071"
+    },
+    {
+      "id_client": "client_13",
+      "Nom": "Bonnet",
+      "Prénom": "Inès",
+      "numero_telephone": "06 01 23 45 67",
+      "email": "ines.bonnet@email.com",
+      "Adresse": "111 Willow St, Birmingham, AL 35233"
+    },
+    {
+      "id_client": "client_14",
+      "Nom": "Fontaine",
+      "Prénom": "Nathan",
+      "numero_telephone": "06 23 45 67 89",
+      "email": "nathan.fontaine@email.com",
+      "Adresse": "222 Magnolia Ave, Birmingham, AL 35205"
+    },
+    {
+      "id_client": "client_15",
+      "Nom": "Lambert",
+      "Prénom": "Chloé",
+      "numero_telephone": "06 34 56 78 90",
+      "email": "chloe.lambert@email.com",
+      "Adresse": "333 Cypress Ln, Birmingham, AL 35205"
+    },
+    {
+      "id_client": "client_16",
+      "Nom": "Vincent",
+      "Prénom": "Mathis",
+      "numero_telephone": "06 45 67 89 01",
+      "email": "mathis.vincent@email.com",
+      "Adresse": "444 Elmwood Dr, Birmingham, AL 35233"
+    },
+    {
+      "id_client": "client_17",
+      "Nom": "Lopez",
+      "Prénom": "Léa",
+      "numero_telephone": "06 56 78 90 12",
+      "email": "lea.lopez@email.com",
+      "Adresse": "555 Redbud Ct, Gardendale, AL 35071"
+    },
+    {
+      "id_client": "client_18",
+      "Nom": "Fournier",
+      "Prénom": "Romain",
+      "numero_telephone": "06 67 89 01 23",
+      "email": "romain.fournier@email.com",
+      "Adresse": "666 Dogwood Rd, Birmingham, AL 35205"
+    },
+    {
+      "id_client": "client_19",
+      "Nom": "Chevalier",
+      "Prénom": "Clara",
+      "numero_telephone": "06 78 90 12 34",
+      "email": "clara.chevalier@email.com",
+      "Adresse": "777 Aspen Ln, Birmingham, AL 35216"
+    },
+    {
+      "id_client": "client_20",
+      "Nom": "Meyer",
+      "Prénom": "Louis",
+      "numero_telephone": "06 89 01 23 45",
+      "email": "louis.meyer@email.com",
+      "Adresse": "888 Holly Dr, Birmingham, AL 35204"
+    },
+    {
+      "id_client": "client_21",
+      "Nom": "Robin",
+      "Prénom": "Lilou",
+      "numero_telephone": "06 90 12 34 56",
+      "email": "lilou.robin@email.com",
+      "Adresse": "999 Spruce Pl, Birmingham, AL 35203"
+    },
+    {
+      "id_client": "client_22",
+      "Nom": "Lacroix",
+      "Prénom": "Hugo",
+      "numero_telephone": "06 01 23 45 67",
+      "email": "hugo.lacroix@email.com",
+      "Adresse": "111 Pine Cir, Birmingham, AL 35205"
+    },
+    {
+      "id_client": "client_23",
+      "Nom": "Mercier",
+      "Prénom": "Zoé",
+      "numero_telephone": "06 12 34 56 78",
+      "email": "zoe.mercier@email.com",
+      "Adresse": "222 Oak Ln, Birmingham, AL 35209"
+    },
+    {
+      "id_client": "client_24",
+      "Nom": "Perrin",
+      "Prénom": "Jules",
+      "numero_telephone": "06 23 45 67 89",
+      "email": "jules.perrin@email.com",
+      "Adresse": "333 Maple Ave, Gardendale, AL 35071"
+    },
+    {
+      "id_client": "client_25",
+      "Nom": "Roussel",
+      "Prénom": "Alice",
+      "numero_telephone": "06 34 56 78 90",
+      "email": "alice.roussel@email.com",
+      "Adresse": "444 Main St, Vestavia Hills, AL 35216"
+    }
+  ]
+}
